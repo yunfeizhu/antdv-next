@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Select 受控值同步</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f6fa; color: #202936; font: 14px/1.7 system-ui, sans-serif; }
+    main { max-width: 1120px; margin: 48px auto; padding: 32px; background: white; border-radius: 14px; border: 1px solid #e8ebf0; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .eyebrow { color: #637084; font-size: 13px; }
+    h1 { margin: 2px 0 0; font-size: 25px; }
+    h2 { margin: 0; font-size: 17px; }
+    .intro { margin: 22px 0; color: #526075; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    section { padding: 20px; border: 1px solid #dfe5ed; border-radius: 10px; }
+    .description { min-height: 48px; margin: 10px 0 18px; color: #637084; }
+    .state { min-height: 84px; margin-top: 24px; padding: 12px; border-radius: 7px; background: #f4f6fa; font-size: 12px; overflow-wrap: anywhere; }
+    .state div + div { margin-top: 5px; }
+    code { font-family: ui-monospace, monospace; color: #1e4d85; }
+    .note { margin: 20px 0 0; color: #637084; font-size: 12px; }
+    @media(max-width: 720px) { main { margin: 12px; padding: 20px; } .cards { grid-template-columns: 1fr; } h1 { font-size: 21px; } .description { min-height: auto; } }
+  </style>
+</head>
+<body><div id="app"></div><script src="./demo.js"></script></body>
+</html>
